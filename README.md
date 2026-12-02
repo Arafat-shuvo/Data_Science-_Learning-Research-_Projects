@@ -245,10 +245,6 @@ Contributions, suggestions, discussions, and collaborations are welcome.
 
 If you find this repository useful, consider giving it a ⭐ star!
 
----
 
-<p align="center">
-  **Learn • Analyze • Experiment • Build • Research**
-</p><p align="center">
   © 2026 | Data Science Learning & Research Repository
 </p>
