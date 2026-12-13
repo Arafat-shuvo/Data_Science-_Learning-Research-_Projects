@@ -34,3 +34,17 @@ _Add official documentation, textbooks, papers, and reliable learning resources 
 - [ ] Notes completed
 - [ ] Code examples completed
 - [ ] Exercises completed
+
+
+## Expanded practice and quality gates
+- Build a JSON-backed command-line expense tracker with add/list/summary commands.
+- Build a CSV grade analyzer that reports count, mean, median, and invalid records.
+- Build a log parser that handles missing files and malformed lines safely.
+- Add pytest coverage for normal, boundary, and invalid inputs.
+- Record supported Python version and install steps; keep raw inputs and generated outputs separate.
+
+## Completion checklist
+- [ ] Exercises cover syntax, control flow, collections, functions, files, and OOP.
+- [ ] Public functions have type hints and useful docstrings.
+- [ ] Tests can run from a clean environment.
+- [ ] No machine-specific paths or committed virtual environments.
