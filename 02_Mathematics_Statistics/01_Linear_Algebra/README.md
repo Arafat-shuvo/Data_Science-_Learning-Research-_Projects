@@ -34,3 +34,22 @@ _Add official documentation, textbooks, papers, and reliable learning resources 
 - [ ] Notes completed
 - [ ] Code examples completed
 - [ ] Exercises completed
+
+
+## Applied notebook sequence
+1. Visualize vector addition, norms, angles, and projections in 2D.
+2. Compare matrix multiplication with element-wise multiplication and inspect shapes.
+3. Solve an overdetermined system using least squares.
+4. Approximate a matrix using truncated SVD and plot reconstruction error.
+
+## Numerical considerations
+- Prefer solving linear systems over explicitly computing a matrix inverse.
+- Inspect matrix rank and condition number before interpreting a solution.
+- Explain why floating-point results may differ slightly from hand calculations.
+- Use fixed seeds for generated examples and validate against NumPy routines.
+
+## Completion checklist
+- [ ] Every operation documents input and output dimensions.
+- [ ] Include both algebraic and geometric explanations.
+- [ ] Discuss singular and ill-conditioned matrices.
+- [ ] Validate notebook outputs against NumPy linear algebra functions.
